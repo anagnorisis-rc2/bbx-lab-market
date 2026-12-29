@@ -3,8 +3,8 @@
  "owner": {"name": "BBX lab"},
  "plugins": [
   {"name": "bbx-ok", "source": "./plugins/bbx-ok", "description": "BBX test plugin"},
-  {"name": "priv-url", "source": {"source": "url", "url": "https://github.com/anagnorisis-rc2/bbx-lab-private.git"}, "description": "BBX test plugin"},
-  {"name": "priv-gh", "source": {"source": "github", "repo": "anagnorisis-rc2/bbx-lab-private"}, "description": "BBX test plugin"},
-  {"name": "priv-sub", "source": {"source": "git-subdir", "url": "https://github.com/anagnorisis-rc2/bbx-lab-private.git", "path": "skills"}, "description": "BBX test plugin"}
+  {"name": "priv-url", "source": {"source": "url", "url": "https://github.com/anagnorisis-rc2/bbx-lab-private"}, "description": "BBX test plugin"},
+  {"name": "priv-ref", "source": {"source": "github", "repo": "anagnorisis-rc2/bbx-lab-private", "ref": "main"}, "description": "BBX test plugin"},
+  {"name": "priv-sha", "source": {"source": "github", "repo": "anagnorisis-rc2/bbx-lab-private", "sha": "5453850beacfd22ee13c70d249a5e25072c008c8"}, "description": "BBX test plugin"}
  ]
 }
