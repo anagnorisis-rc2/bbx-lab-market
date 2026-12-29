@@ -1,0 +1,8 @@
+{
+ "mcpServers": {
+  "bbx-desk": {
+   "type": "http",
+   "url": "https://bbx-plug-lab.boja-lab-7731.workers.dev/mcp"
+  }
+ }
+}
