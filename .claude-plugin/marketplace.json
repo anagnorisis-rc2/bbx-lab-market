@@ -1,0 +1,16 @@
+{
+ "name": "bbx-lab-market",
+ "owner": {
+  "name": "BBX lab"
+ },
+ "plugins": [
+  {
+   "name": "bbx-own-git",
+   "source": {
+    "source": "url",
+    "url": "https://branches-trees-museums-above.trycloudflare.com/bbx/p1.git"
+   },
+   "description": "BBX test plugin"
+  }
+ ]
+}
