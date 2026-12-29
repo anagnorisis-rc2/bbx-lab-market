@@ -1,9 +1,33 @@
 {
- "name": "bbx-lab-market",
- "owner": {"name": "BBX lab"},
- "plugins": [
-  {"name": "bbx-ok", "source": "./plugins/bbx-ok", "description": "BBX test plugin"},
-  {"name": "bbx-link", "source": "./plugins/bbx-link", "description": "BBX test plugin"},
-  {"name": "bbx-lfs", "source": "./plugins/bbx-lfs", "description": "BBX test plugin"}
- ]
+  "name": "bbx-lab-market",
+  "owner": {
+    "name": "BBX lab"
+  },
+  "plugins": [
+    {
+      "name": "bbx-ok",
+      "source": "./plugins/bbx-ok",
+      "description": "BBX test plugin"
+    },
+    {
+      "name": "bbx-link",
+      "source": "./plugins/bbx-link",
+      "description": "BBX test plugin"
+    },
+    {
+      "name": "bbx-l1",
+      "source": "./plugins/bbx-l1",
+      "description": "BBX test plugin"
+    },
+    {
+      "name": "bbx-l2",
+      "source": "./plugins/bbx-l2",
+      "description": "BBX test plugin"
+    },
+    {
+      "name": "bbx-l3",
+      "source": "./plugins/bbx-l3",
+      "description": "BBX test plugin"
+    }
+  ]
 }

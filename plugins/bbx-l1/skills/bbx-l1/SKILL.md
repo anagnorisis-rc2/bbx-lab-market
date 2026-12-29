@@ -1,5 +1,5 @@
 ---
-name: bbx-lfs
+name: bbx-l1
 description: BBX test skill
 ---
 
